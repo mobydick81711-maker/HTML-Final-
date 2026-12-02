@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="index.html">♛</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="offerings.html">Government Types</a>
+            <a href="register.html">Register</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <button onclick="toggleDarkMode()">Dark Mode</button>
+    </header>
+
+    <section class="page-title">
+        <h1>Register for Our Guide</h1>
+        <p>Sign up for our educational government guide.</p>
+    </section>
+
+    <section class="content">
+        <form onsubmit="showConfirmation(event, 'register-message')">
+
+            <label>Full Name *</label>
+            <input type="text" required>
+
+            <label>Email *</label>
+            <input type="email" required>
+
+            <label>Phone Number *</label>
+            <input type="tel" required>
+
+            <label>School or Organization</label>
+            <input type="text">
+
+            <label>Choose a Study Session *</label>
+            <select required>
+                <option value="">Select a session</option>
+                <option>Feudalism</option>
+                <option>Absolute Monarchy</option>
+                <option>Constitutional Monarchy</option>
+                <option>Republic</option>
+            </select>
+
+            <label>Choose a Study Guide *</label>
+            <select required>
+                <option value="">Select a guide</option>
+                <option>Quick Overview</option>
+                <option>Detailed Study Guide</option>
+            </select>
+
+            <label>Additional Notes</label>
+            <textarea rows="4"></textarea>
+
+            <label class="checkbox-label">
+                <input type="checkbox" required>
+                I agree to be contacted about this project.
+            </label>
+
+            <button type="submit" class="submit-button">
+                Submit Registration
+            </button>
+
+            <p id="register-message" class="confirmation"></p>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>Created by Matthew Tomich and Jace Verbin</p>
+        <a href="contact.html">Contact list</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
