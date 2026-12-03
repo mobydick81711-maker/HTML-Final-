@@ -136,7 +136,14 @@ header button {
 .cards {
     display: flex;
     flex-direction: column;
-    text-alight: center;
+    text-align: center;
+}
+
+.cards .card {
+    width: 100%;
+    max-width: 700px;
+    align-self: center;
+    padding: 8px 15px;
 }
 
 .card {
@@ -285,6 +292,10 @@ body.dark-mode th {
 
     .cards {
         grid-template-columns: 1fr;
+    }
+
+    .cards .card {
+        width: 100%;
     }
 
     .image-gallery {
