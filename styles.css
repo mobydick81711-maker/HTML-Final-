@@ -134,9 +134,9 @@ header button {
 /* Information cards */
 
 .cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
+    display: flex;
+    flex-direction: column;
+    text-alight: center;
 }
 
 .card {
