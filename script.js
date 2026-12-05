@@ -28,7 +28,9 @@ function toggleDarkMode() {
     }
 
     
-    //didnt learn any of this so i had to figure out how to do it. thank you internet for teaching me how in the world to mix two coding languages.
+    //had to figure out how to do this, for loop works good here this is really reminiscent of python in js form
+    //thank you internet for teaching me how to mix two coding languages.
+    //unfortunate our hand was forced to use "document." for these but its the only way to have it direct affect html
     document.body.style.backgroundColor = bodyBackground;
     document.body.style.color = bodyText;
 
