@@ -1,9 +1,8 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -27,7 +26,7 @@
     </section>
 
     <section class="content">
-        <form onsubmit="showConfirmation(event, 'register-message')">
+        <div class="form-container">
 
             <label>Full Name *</label>
             <input type="text" required>
@@ -36,42 +35,35 @@
             <input type="email" required>
 
             <label>Phone Number *</label>
-            <input type="tel" required>
+            <input type="text" required>
 
             <label>School or Organization</label>
             <input type="text">
 
-            <label>Choose a Study Session *</label>
+            <label>Choose a Government Type *</label>
             <select required>
-                <option value="">Select a session</option>
+                <option>Select a government type</option>
                 <option>Feudalism</option>
                 <option>Absolute Monarchy</option>
                 <option>Constitutional Monarchy</option>
                 <option>Republic</option>
             </select>
 
-            <label>Choose a Study Guide *</label>
+            <label>Choose a Study Method *</label>
             <select required>
-                <option value="">Select a guide</option>
-                <option>Quick Overview</option>
-                <option>Detailed Study Guide</option>
+                <option>Select a method</option>
+                <option>Quick Summary</option>
+                <option>In-Depth Study Guide</option>
             </select>
 
-            <label>Additional Notes</label>
-            <textarea rows="4"></textarea>
 
-            <label class="checkbox-label">
-                <input type="checkbox" required>
-                I agree to be contacted about this project.
-            </label>
-
-            <button type="submit" class="submit-button">
+            <button class="submit-button">
                 Submit Registration
             </button>
 
             <p id="register-message" class="confirmation"></p>
 
-        </form>
+        </div>
     </section>
 
     <footer>

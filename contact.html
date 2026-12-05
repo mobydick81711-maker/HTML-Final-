@@ -1,9 +1,8 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -23,43 +22,43 @@
 
     <section class="page-title">
         <h1>Contact Us</h1>
-        <p>Have questions? Send us a message!</p>
+        <p>Have questions?</p>
     </section>
 
     <section class="content">
 
-        <h2>Send Us a Message</h2>
+        <h2>Send a message</h2>
 
-        <form onsubmit="showConfirmation(event, 'contact-message')">
+        <div class="form-container">
 
             <label>Name *</label>
             <input type="text" required>
 
             <label>Email *</label>
-            <input type="email" required>
+            <input type="text" required>
 
             <label>Subject</label>
             <input type="text">
 
             <label>Message *</label>
-            <textarea rows="5" required></textarea>
+            <input type="text" required>
 
             <button type="submit" class="submit-button">
                 Send Message
             </button>
 
-            <p id="contact-message" class="confirmation"></p>
+         
 
-        </form>
+        </div>
 
         <div class="card">
             <h2>Contact Information</h2>
 
-            <p><strong>Email:</strong> governmentguide@gmail.com</p>
+            <p><strong>Email:</strong> TypesOGov@gmail.com</p>
 
             <p><strong>Phone:</strong> (555) 670-2026</p>
 
-            <p><strong>Social Media:</strong> @GovernmentGuide</p>
+            <p><strong>Social Media:</strong> @TypesOGovmnt</p>
 
             <p><strong>Creators:</strong> Matthew Tomich and Jace Verbin</p>
         </div>

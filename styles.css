@@ -52,7 +52,7 @@ header button {
 
 /* Homepage background */
 
-.hero {
+.indextitlecard {
     background-image:
         linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
         url("https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=1500&q=80");
@@ -69,12 +69,12 @@ header button {
     padding: 30px;
 }
 
-.hero h1 {
+.indextitlecard h1 {
     font-size: 38px;
     text-transform: uppercase;
 }
 
-.hero p {
+.indextitlecard p {
     font-size: 20px;
 }
 
@@ -195,7 +195,7 @@ th {
 
 /* Forms */
 
-form {
+.form-container {
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -250,29 +250,6 @@ footer a {
     color: white;
 }
 
-/* Dark mode */
-
-body.dark-mode {
-    background-color: #242424;
-    color: white;
-}
-
-body.dark-mode .page-title,
-body.dark-mode .card,
-body.dark-mode form {
-    background-color: #353535;
-    color: white;
-}
-
-body.dark-mode .card h2,
-body.dark-mode .card h3 {
-    color: #ffaaaa;
-}
-
-body.dark-mode th {
-    background-color: #8f4145;
-}
-
 /* Mobile screen adjustments */
 
 @media (max-width: 650px) {
@@ -302,7 +279,7 @@ body.dark-mode th {
         grid-template-columns: 1fr;
     }
 
-    .hero h1 {
+    .indextitlecard h1 {
         font-size: 28px;
     }
 
